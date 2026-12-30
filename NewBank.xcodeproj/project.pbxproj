@@ -1,0 +1,30 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1; classes = {}; objectVersion = 77;
+objects = {
+A00000000000000000000001 = {isa = PBXProject; buildConfigurationList = C00000000000000000000001; mainGroup = B00000000000000000000001; productRefGroup = B00000000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (1A0000000000000000000001, 1A0000000000000000000002); };
+B00000000000000000000001 = {isa = PBXGroup; children = (B00000000000000000000003, B00000000000000000000004, B00000000000000000000002); sourceTree = "<group>"; };
+B00000000000000000000002 = {isa = PBXGroup; name = Products; children = (F00000000000000000000001, F00000000000000000000002); sourceTree = "<group>"; };
+B00000000000000000000003 = {isa = PBXFileSystemSynchronizedRootGroup; path = NewBank; sourceTree = "<group>"; };
+B00000000000000000000004 = {isa = PBXFileSystemSynchronizedRootGroup; path = NewBankTests; sourceTree = "<group>"; };
+F00000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = NewBank.app; sourceTree = BUILT_PRODUCTS_DIR; };
+F00000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = NewBankTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+1A0000000000000000000001 = {isa = PBXNativeTarget; name = NewBank; productName = NewBank; productType = "com.apple.product-type.application"; productReference = F00000000000000000000001; buildConfigurationList = C00000000000000000000002; buildPhases = (1B0000000000000000000001, 1B0000000000000000000002); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (B00000000000000000000003); };
+1A0000000000000000000002 = {isa = PBXNativeTarget; name = NewBankTests; productName = NewBankTests; productType = "com.apple.product-type.bundle.unit-test"; productReference = F00000000000000000000002; buildConfigurationList = C00000000000000000000003; buildPhases = (1B0000000000000000000003); buildRules = (); dependencies = (D00000000000000000000001); fileSystemSynchronizedGroups = (B00000000000000000000004); };
+1B0000000000000000000001 = {isa = PBXSourcesBuildPhase; files = (); };
+1B0000000000000000000002 = {isa = PBXResourcesBuildPhase; files = (); };
+1B0000000000000000000003 = {isa = PBXSourcesBuildPhase; files = (); };
+D00000000000000000000001 = {isa = PBXTargetDependency; target = 1A0000000000000000000001; targetProxy = D00000000000000000000002; };
+D00000000000000000000002 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = 1A0000000000000000000001; remoteInfo = NewBank; };
+C00000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000001, E00000000000000000000002); defaultConfigurationName = Release; };
+C00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000003, E00000000000000000000004); defaultConfigurationName = Release; };
+C00000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (E00000000000000000000005, E00000000000000000000006); defaultConfigurationName = Release; };
+E00000000000000000000001 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; ENABLE_TESTABILITY = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; };
+E00000000000000000000002 = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; }; };
+E00000000000000000000003 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.NewBank; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_KEY_CFBundleDisplayName = "New Bank"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; TARGETED_DEVICE_FAMILY = 1; }; };
+E00000000000000000000004 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.NewBank; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_KEY_CFBundleDisplayName = "New Bank"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; TARGETED_DEVICE_FAMILY = 1; }; };
+E00000000000000000000005 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.NewBankTests; PRODUCT_NAME = "$(TARGET_NAME)"; GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewBank.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewBank"; BUNDLE_LOADER = "$(TEST_HOST)"; }; };
+E00000000000000000000006 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.NewBankTests; PRODUCT_NAME = "$(TARGET_NAME)"; GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewBank.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewBank"; BUNDLE_LOADER = "$(TEST_HOST)"; }; };
+};
+rootObject = A00000000000000000000001;
+}
